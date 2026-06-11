@@ -1,4 +1,5 @@
 import MyLogo from "../assets/react.svg";
+import { Link } from "react-router-dom";
 
 const Navbar = () => {
   return (
@@ -8,15 +9,18 @@ const Navbar = () => {
 
       {/* Menu */}
       <div className="flex gap-6 text-gray-700 font-medium">
-        <a href="#" className="hover:text-indigo-600">
+        <Link to="/" className="hover:text-indigo-600">
           Home
-        </a>
-        <a href="#" className="hover:text-indigo-600">
+        </Link>
+        <Link to="/contanct" className="hover:text-indigo-600">
           Products
-        </a>
-        <a href="#" className="hover:text-indigo-600">
+        </Link>
+        <Link to="/users" className="hover:text-indigo-600">
           Users
-        </a>
+        </Link>
+        <Link to="/about" className="hover:text-indigo-600">
+          Posts
+        </Link>
       </div>
 
       {/* Button */}

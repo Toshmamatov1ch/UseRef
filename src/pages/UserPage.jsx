@@ -1,6 +1,7 @@
 import React, { use, useEffect } from "react";
 import { useState } from "react";
 import UserCard from "../components/UserCard";
+import Navbar from "../components/Navbar";
 
 function UserPage() {
   let [users, setUsers] = useState([]);
@@ -26,10 +27,12 @@ function UserPage() {
   }, []);
 
   return (
-    <div style={{ display: "flex", gap: 20, flexWrap: "wrap" }}>
-      {users.map((user) => (
-        <UserCard key={user.id} user={user} />
-      ))}
+    <div>
+      <div style={{ display: "flex", gap: 20, flexWrap: "wrap" }}>
+        {users.map((user) => (
+          <UserCard key={user.id} user={user} />
+        ))}
+      </div>
     </div>
   );
 }
