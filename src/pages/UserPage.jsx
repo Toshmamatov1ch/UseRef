@@ -28,7 +28,7 @@ function UserPage() {
 
   return (
     <div>
-      <div style={{ display: "flex", gap: 20, flexWrap: "wrap" }}>
+      <div className="grid grid-cols-5 gap-5 py-20 px-10">
         {users.map((user) => (
           <UserCard key={user.id} user={user} />
         ))}

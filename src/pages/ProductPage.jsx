@@ -30,10 +30,7 @@ function ProductPage({ product }) {
 
   return (
     <div>
-      <div
-        style={{ display: "flex", gap: 20, flexWrap: "wrap" }}
-        className="py-10"
-      >
+      <div className="py-20 grid grid-cols-5 gap-5 px-10 ">
         {products.map((product) => (
           <ProductCard key={product.id} product={product} />
         ))}
