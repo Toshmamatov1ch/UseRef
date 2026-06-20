@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function getInitials(name) {
   return name
     .split(" ")
@@ -28,9 +30,12 @@ const UserCard = ({ user }) => {
       </div>
 
       {/* Button */}
-      <button className="mt-4 w-full bg-indigo-600 hover:bg-indigo-700 text-white py-2 rounded-xl transition">
+      <Link
+        to={`/detail/${user.id}`}
+        className="mt-4 w-full bg-indigo-600 hover:bg-indigo-700 text-white py-2 rounded-xl transition"
+      >
         View Profile
-      </button>
+      </Link>
     </div>
   );
 };

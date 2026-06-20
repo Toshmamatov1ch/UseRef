@@ -11,6 +11,7 @@ import AdminLayout from "./layouts/AdminLayout";
 import AdminPostPage from "./pages/admin/AdminPostPage";
 import AdminProductPage from "./pages/admin/AdminProductPage";
 import AdminUserPage from "./pages/admin/AdminUserPage";
+import Detail from "./pages/Detail";
 
 function App() {
   const routers = createBrowserRouter([
@@ -33,6 +34,10 @@ function App() {
         {
           path: "users",
           element: <UserPage />,
+        },
+        {
+          path: "detail/:id",
+          element: <Detail />,
         },
       ],
     },
